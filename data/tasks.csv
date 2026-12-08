@@ -1,0 +1,4 @@
+task_id,task_name,category,priority,deadline,status,created_date
+1,Complete Python Assignment,Study,High,2026-12-10,Completed,2026-12-07
+2,Physics Lab,Study,Medium,2026-12-10,Pending,2026-12-08
+3,Maths Assignment,Study,Medium,2026-12-12,Pending,2026-12-08
